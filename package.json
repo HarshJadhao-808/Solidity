@@ -1,0 +1,28 @@
+{
+  "name": "solidity",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HarshJadhao-808/Solidity.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HarshJadhao-808/Solidity/issues"
+  },
+  "homepage": "https://github.com/HarshJadhao-808/Solidity#readme",
+  "description": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.4",
+    "@types/node": "^22.19.11",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.1.7",
+    "typescript": "~5.8.0"
+  },
+  "type": "module"
+}
